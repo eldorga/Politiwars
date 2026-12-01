@@ -7,10 +7,10 @@
 **Arcade de acción 2D en pixel art con oleadas, 88 armas, jefes, casino y humor político.**
 Gratis, en el navegador, en **PC y móvil**.
 
-### [▶ Jugar ahora en el navegador](https://eldorga.github.io/politiwars/)
+### [▶ Jugar ahora en el navegador](https://eldorga.github.io/Politiwars/)
 
-[![Jugar](https://img.shields.io/badge/jugar-web-ffe14a?style=for-the-badge&labelColor=0c0614)](https://eldorga.github.io/politiwars/)
-[![Descargas](https://img.shields.io/badge/descargas-Windows%20·%20Linux%20·%20macOS-3ddc6a?style=for-the-badge&labelColor=0c0614)](https://github.com/eldorga/politiwars/releases/latest)
+[![Jugar](https://img.shields.io/badge/jugar-web-ffe14a?style=for-the-badge&labelColor=0c0614)](https://eldorga.github.io/Politiwars/)
+[![Descargas](https://img.shields.io/badge/descargas-Windows%20·%20Linux%20·%20macOS-3ddc6a?style=for-the-badge&labelColor=0c0614)](https://github.com/eldorga/Politiwars/releases/latest)
 ![Versión](https://img.shields.io/badge/versión-v1.16.0--alpha-ff7a3c?style=for-the-badge&labelColor=0c0614)
 ![Godot](https://img.shields.io/badge/Godot-4.7-478cbf?style=for-the-badge&labelColor=0c0614)
 
@@ -18,7 +18,7 @@ Gratis, en el navegador, en **PC y móvil**.
 
 </div>
 
-> *Politiwars is a free 2D pixel-art arcade shooter with enemy waves, bosses, 88 weapons, a shop and a casino. Play it in your browser on PC or phone: **https://eldorga.github.io/politiwars/** · Downloads for Windows, Linux and macOS in [Releases](https://github.com/eldorga/politiwars/releases).*
+> *Politiwars is a free 2D pixel-art arcade shooter with enemy waves, bosses, 88 weapons, a shop and a casino. Play it in your browser on PC or phone: **https://eldorga.github.io/Politiwars/** · Downloads for Windows, Linux and macOS in [Releases](https://github.com/eldorga/Politiwars/releases).*
 
 ## Qué es
 
@@ -33,12 +33,12 @@ Un shooter arcade de oleadas con estética de recreativa de los 90 y tono de par
 
 | Dónde | Cómo |
 |---|---|
-| **Navegador (PC y móvil)** | <https://eldorga.github.io/politiwars/>: sin instalar nada. Tras JUGAR eliges **PC** (teclado y ratón) o **MÓVIL** (dos joysticks y botones). En iPhone, «Añadir a pantalla de inicio» para verlo a pantalla completa. |
-| **Windows, Linux, macOS** | [Releases](https://github.com/eldorga/politiwars/releases/latest): descarga, descomprime y ejecuta. Sumas SHA-256 incluidas. |
-| **Descargas y versiones** | <https://eldorga.github.io/politiwars/descargas/>: todas las releases con sus cambios. |
+| **Navegador (PC y móvil)** | <https://eldorga.github.io/Politiwars/>: sin instalar nada. Tras JUGAR eliges **PC** (teclado y ratón) o **MÓVIL** (dos joysticks y botones). En iPhone, «Añadir a pantalla de inicio» para verlo a pantalla completa. |
+| **Windows, Linux, macOS** | [Releases](https://github.com/eldorga/Politiwars/releases/latest): descarga, descomprime y ejecuta. Sumas SHA-256 incluidas. |
+| **Descargas y versiones** | <https://eldorga.github.io/Politiwars/descargas/>: todas las releases con sus cambios. |
 | **itch.io** | La misma build web, en la ficha del juego. |
 
-Los guardados del navegador son por dominio; con una **cuenta opcional** (usuario y contraseña, sin email, 16+) el progreso se sincroniza entre equipos. [Privacidad](https://eldorga.github.io/politiwars/privacidad/).
+Los guardados del navegador son por dominio; con una **cuenta opcional** (usuario y contraseña, sin email, 16+) el progreso se sincroniza entre equipos. [Privacidad](https://eldorga.github.io/Politiwars/privacidad/).
 
 ## Controles
 
@@ -63,4 +63,4 @@ Parodia satírica y obra de ficción; sin relación con ninguna persona, marca u
 
 ---
 
-Este repositorio contiene las **descargas** ([Releases](https://github.com/eldorga/politiwars/releases)) y la portada del proyecto. Web: <https://eldorga.github.io/politiwars/> · Privacidad: <https://eldorga.github.io/politiwars/privacidad/>
+Este repositorio contiene las **descargas** ([Releases](https://github.com/eldorga/Politiwars/releases)) y la portada del proyecto. Web: <https://eldorga.github.io/Politiwars/> · Privacidad: <https://eldorga.github.io/Politiwars/privacidad/>
