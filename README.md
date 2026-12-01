@@ -2,6 +2,8 @@
 
 # Politiwars
 
+> Versión actual del juego: **v1.16.0-alpha**.
+
 **Arcade de acción 2D en pixel art con oleadas, 88 armas, jefes, casino y humor político.**
 Gratis, en el navegador, en **PC y móvil**.
 
@@ -9,7 +11,7 @@ Gratis, en el navegador, en **PC y móvil**.
 
 [![Jugar](https://img.shields.io/badge/jugar-web-ffe14a?style=for-the-badge&labelColor=0c0614)](https://eldorga.github.io/politiwars/)
 [![Descargas](https://img.shields.io/badge/descargas-Windows%20·%20Linux%20·%20macOS-3ddc6a?style=for-the-badge&labelColor=0c0614)](https://github.com/eldorga/politiwars/releases/latest)
-![Versión](https://img.shields.io/badge/versión-v1.15.2--alpha-ff7a3c?style=for-the-badge&labelColor=0c0614)
+![Versión](https://img.shields.io/badge/versión-v1.16.0--alpha-ff7a3c?style=for-the-badge&labelColor=0c0614)
 ![Godot](https://img.shields.io/badge/Godot-4.7-478cbf?style=for-the-badge&labelColor=0c0614)
 
 ![Portada de Politiwars](media/portada.png)
@@ -20,7 +22,7 @@ Gratis, en el navegador, en **PC y móvil**.
 
 ## Qué es
 
-Un shooter arcade de oleadas con estética de recreativa de los 90 y tono de parodia política. Aguantas oleadas de enemigos, derrotas jefes, completas contratos, subes de nivel, compras armas y mejoras, conduces un coche y te juegas los dólares en un casino de tragaperras con bote progresivo. Es una **parodia satírica**: los personajes y situaciones son ficticios.
+Un shooter arcade de oleadas con estética de recreativa de los 90 y tono de parodia política. Aguantas oleadas de enemigos, derrotas jefes, completas contratos, subes de nivel, compras armas y mejoras, conduces un coche y te juegas los dólares en un casino de tragaperras con bote progresivo y los gastas en el **Cuartel**, una sala de mejoras permanentes (daño, vidas, velocidad…) con rangos, retos semanales y una campaña perpetua. Es una **parodia satírica**: los personajes y situaciones son ficticios.
 
 |  |  |
 |---|---|
