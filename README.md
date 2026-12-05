@@ -1,5 +1,7 @@
 <div align="center">
 
+<img src="media/logo.png" width="240" alt="Logo de Politiwars: sello dorado con la cúpula del Capitolio y el rótulo POLITIWARS">
+
 # Politiwars
 
 > Versión actual del juego: **v1.26.1-alpha**.
@@ -11,7 +13,7 @@ Gratis, en el navegador, en **PC y móvil**.
 
 [![Jugar](https://img.shields.io/badge/jugar-web-ffe14a?style=for-the-badge&labelColor=0c0614)](https://eldorga.github.io/Politiwars/)
 [![Descargas](https://img.shields.io/badge/descargas-Windows%20·%20Linux%20·%20macOS-3ddc6a?style=for-the-badge&labelColor=0c0614)](https://github.com/eldorga/Politiwars/releases/latest)
-![Versión](https://img.shields.io/badge/versión-v1.16.0--alpha-ff7a3c?style=for-the-badge&labelColor=0c0614)
+![Versión](https://img.shields.io/github/v/release/eldorga/Politiwars?include_prereleases&label=versión&color=ff7a3c&style=for-the-badge&labelColor=0c0614)
 ![Godot](https://img.shields.io/badge/Godot-4.7-478cbf?style=for-the-badge&labelColor=0c0614)
 
 ![Portada de Politiwars](media/portada.png)
