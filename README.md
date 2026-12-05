@@ -4,7 +4,7 @@
 
 # Politiwars
 
-> Versión actual del juego: **v1.26.1-alpha**.
+> Versión actual del juego: **v1.27.0-alpha**.
 
 **Arcade de acción 2D en pixel art con oleadas, 88 armas, jefes, casino y humor político.**
 Gratis, en el navegador, en **PC y móvil**.
@@ -57,7 +57,7 @@ Los guardados del navegador son por dominio; con una **cuenta opcional** (usuari
 
 ## Créditos
 
-Personajes y vendedores: **CraftPix** (Gangster y Trader Pixel Character Packs). Armas: **Jestan** (The Ultimate Weapons Pack). Balas: *All Fire Bullet Pixel 16×16*. Efectos de combate: **pixelfx** (patch-gg). Fuente: **Press Start 2P** (CodeMan38, OFL). Los packs se recolorean sin tocar un píxel. Voces y sonidos: ElevenLabs. Motor: [Godot](https://godotengine.org/). Servidor de cuentas: Supabase.
+Personajes y vendedores: **CraftPix** (Gangster y Trader Pixel Character Packs). Armas: **Jestan** (The Ultimate Weapons Pack). Balas: *All Fire Bullet Pixel 16×16*. Efectos de combate: **pixelfx** (patch-gg). Fuente: **Press Start 2P** (CodeMan38, OFL). Los packs se recolorean sin tocar un píxel. Voces y sonidos: ElevenLabs (la narración en castellano parte de la voz Piper `es_ES-davefx`, CC0). Motor: [Godot](https://godotengine.org/). Servidor de cuentas: Supabase.
 
 ## Aviso
 
