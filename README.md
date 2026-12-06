@@ -4,7 +4,7 @@
 
 # Politiwars
 
-> Versión actual del juego: **v1.28.2-alpha**.
+> Versión actual del juego: **v1.29.0-alpha**.
 
 **Arcade de acción 2D en pixel art con oleadas, 88 armas, jefes, casino y humor político.**
 Gratis, en el navegador, en **PC y móvil**.
@@ -52,7 +52,7 @@ Los guardados del navegador son por dominio; con una **cuenta opcional** (usuari
 | Correr | `Shift` | Automático tras 2 s moviéndote |
 | Golpe rápido / fuerte | `V` o clic derecho / `C` | Botones GOLPE / FUERTE |
 | Recargar · Súper del líder | `R` · `Q` | Botones RECARGA · SÚPER |
-| Defensa o contrato · Coche | `E` · `F` | Botones DEFENSA · COCHE |
+| Defensa o contrato | `E` | Botón DEFENSA |
 | Pausa | `Esc` | Botón de pausa |
 
 ## Créditos
