@@ -4,7 +4,7 @@
 
 # Politiwars
 
-> Versión actual del juego: **v1.40.0-alpha**.
+> Versión actual del juego: **v1.41.0-alpha**.
 
 **Arcade de acción 2D en pixel art con oleadas, 88 armas, jefes, casino y humor político.**
 Gratis, en el navegador, en **PC y móvil**.
@@ -24,7 +24,7 @@ Gratis, en el navegador, en **PC y móvil**.
 
 ## Qué es
 
-Un shooter arcade de oleadas con estética de recreativa de los 90 y tono de parodia política. Aguantas oleadas de enemigos, derrotas jefes, completas contratos, subes de nivel, compras armas y mejoras, conduces un coche y te juegas los dólares en un casino de tragaperras con bote progresivo y los gastas en el **Cuartel**, una sala de mejoras permanentes (daño, vidas, velocidad…) con rangos, retos semanales y una campaña perpetua. Es una **parodia satírica**: los personajes y situaciones son ficticios.
+Un shooter arcade de oleadas con estética de recreativa de los 90 y tono de parodia política. Aguantas oleadas de enemigos, derrotas jefes, completas contratos, subes de nivel, compras armas y mejoras, conduces un coche y te juegas los dólares en un casino de tragaperras con bote progresivo y los gastas en el **Cuartel**, una sala de mejoras permanentes (daño, vidas, velocidad…) con rangos, retos semanales y un modo INFINITO. Es una **parodia satírica**: los personajes y situaciones son ficticios.
 
 |  |  |
 |---|---|
