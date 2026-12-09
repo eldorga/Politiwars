@@ -4,7 +4,7 @@
 
 # Politiwars
 
-> Versión actual del juego: **v1.42.0-alpha**.
+> Versión actual del juego: **v1.43.0-alpha**.
 
 **Arcade de acción 2D en pixel art con oleadas, 88 armas, jefes, casino y humor político.**
 Gratis, en el navegador, en **PC y móvil**.
@@ -24,7 +24,7 @@ Gratis, en el navegador, en **PC y móvil**.
 
 ## Qué es
 
-Un shooter arcade de oleadas con estética de recreativa de los 90 y tono de parodia política. Aguantas oleadas de enemigos, derrotas jefes, completas contratos, subes de nivel, compras armas y mejoras, conduces un coche y te juegas los dólares en un casino de tragaperras con bote progresivo y los gastas en el **Cuartel**, una sala de mejoras permanentes (daño, vidas, velocidad…) con rangos, retos semanales y un modo INFINITO. Es una **parodia satírica**: los personajes y situaciones son ficticios.
+Un shooter arcade de oleadas con estética de recreativa de los 90 y tono de parodia política. Aguantas oleadas de enemigos, derrotas jefes, completas contratos, subes de nivel y compras armas, granadas y mejoras propias de cada arma. Eliges una campaña de 10 oleadas o el modo INFINITO, desbloqueas líderes jugables con súper propio, te juegas los dólares en un casino de tragaperras con bote progresivo y los gastas en la **ARMERÍA**. Cuantas más mejoras llevas y más deprisa matas, más duros se vuelven los enemigos. Es una **parodia satírica**: los personajes y situaciones son ficticios.
 
 |  |  |
 |---|---|
@@ -52,7 +52,7 @@ Los guardados del navegador son por dominio; con una **cuenta opcional** (usuari
 | Correr | `Shift` | Automático tras 2 s moviéndote |
 | Golpe rápido / fuerte | `V` o clic derecho / `C` | Botones GOLPE / FUERTE |
 | Recargar · Súper del líder | `R` · `Q` | Botones RECARGA · SÚPER |
-| Defensa o contrato | `E` | Botón DEFENSA |
+| Contrato, mina o granada | `E` | Botón DEFENSA |
 | Pausa | `Esc` | Botón de pausa |
 
 ## Créditos
