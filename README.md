@@ -7,7 +7,7 @@
 > Versión actual del juego: **v1.50.2-beta**.
 
 **Arcade de acción 2D en pixel art con oleadas, 88 armas, jefes, casino y humor político.**
-Gratis, en el navegador, en **PC y móvil**.
+Gratis, en el navegador. **Está hecho para jugarse en PC** (teclado y ratón): el modo móvil existe solo para poder investigar y probar el juego en ese medio, va mal y no se pensó para ello.
 
 ### [▶ Jugar ahora en el navegador](https://eldorga.github.io/Politiwars/)
 
@@ -35,7 +35,7 @@ Un shooter arcade de oleadas con estética de recreativa de los 90 y tono de par
 
 | Dónde | Cómo |
 |---|---|
-| **Navegador (PC y móvil)** | <https://eldorga.github.io/Politiwars/>: sin instalar nada. Tras JUGAR eliges **PC** (teclado y ratón) o **MÓVIL** (dos joysticks y botones). En iPhone, «Añadir a pantalla de inicio» para verlo a pantalla completa. |
+| **Navegador (PC y móvil)** | <https://eldorga.github.io/Politiwars/>: sin instalar nada. Tras JUGAR eliges **PC** (teclado y ratón) o **MÓVIL** (dos joysticks y botones; **modo experimental que va mal: el juego no se hizo para móvil, juega en PC**). En iPhone, «Añadir a pantalla de inicio» para verlo a pantalla completa. |
 | **Windows, Linux, macOS** | [Releases](https://github.com/eldorga/Politiwars/releases/latest): descarga, descomprime y ejecuta. Sumas SHA-256 incluidas. |
 | **Descargas y versiones** | <https://eldorga.github.io/Politiwars/descargas/>: todas las releases con sus cambios. |
 | **itch.io** | La misma build web, en la ficha del juego. |
