@@ -38,7 +38,6 @@ Un shooter arcade de oleadas con estética de recreativa de los 90 y tono de par
 | **Navegador (PC y móvil)** | <https://eldorga.github.io/Politiwars/>: sin instalar nada. Tras JUGAR eliges **PC** (teclado y ratón) o **MÓVIL** (dos joysticks y botones; **modo experimental que va mal: el juego no se hizo para móvil, juega en PC**). En iPhone, «Añadir a pantalla de inicio» para verlo a pantalla completa. |
 | **Windows, Linux, macOS** | [Releases](https://github.com/eldorga/Politiwars/releases/latest): descarga, descomprime y ejecuta. Sumas SHA-256 incluidas. |
 | **Descargas y versiones** | <https://eldorga.github.io/Politiwars/descargas/>: todas las releases con sus cambios. |
-| **itch.io** | La misma build web, en la ficha del juego. |
 
 Los guardados del navegador son por dominio; con una **cuenta opcional** (usuario y contraseña, sin email, 16+) el progreso se sincroniza entre equipos. [Privacidad](https://eldorga.github.io/Politiwars/privacidad/).
 
