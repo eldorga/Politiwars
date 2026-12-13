@@ -4,7 +4,7 @@
 
 # Politiwars
 
-> Versión actual del juego: **v1.53.0-beta**.
+> Versión actual del juego: **v1.54.0-beta**.
 
 **Arcade de acción 2D en pixel art con oleadas, 88 armas, jefes, casino y humor político.**
 Gratis, en el navegador. **Está hecho para jugarse en PC** (teclado y ratón): el modo móvil existe solo para poder investigar y probar el juego en ese medio, va mal y no se pensó para ello.
@@ -56,7 +56,7 @@ Los guardados del navegador son por dominio; con una **cuenta opcional** (usuari
 
 ## Créditos
 
-Personajes y vendedores: **CraftPix** (Gangster y Trader Pixel Character Packs). Armas: **Jestan** (The Ultimate Weapons Pack). Balas: *All Fire Bullet Pixel 16×16*. Efectos de combate: **pixelfx** (patch-gg). Fuente: **Press Start 2P** (CodeMan38, OFL). Los packs se recolorean sin tocar un píxel. Voces y sonidos: ElevenLabs (las voces en castellano parten de las voces Piper `es_ES-davefx`, CC0, y `es_ES-sharvard`, CC BY 3.0: [Sharvard corpus](https://doi.org/10.7488/ds/75), V. Aubanel, M. L. García Lecumberri y M. Cooke; convertida con ElevenLabs). Motor: [Godot](https://godotengine.org/). Servidor de cuentas: Supabase.
+Personajes y vendedores: **CraftPix** (Gangster y Trader Pixel Character Packs). Armas: **Jestan** (The Ultimate Weapons Pack, licencia propia adaptada de CC BY 4.0); los dibujos de tienda y armería derivan de sus siluetas y están modificados. Balas: *All Fire Bullet Pixel 16×16*. Efectos de combate: **pixelfx** (patch-gg). Fuente: **Press Start 2P** (CodeMan38, OFL). Los packs se recolorean sin tocar un píxel. Voces y sonidos: ElevenLabs (las voces en castellano parten de las voces Piper `es_ES-davefx`, CC0, y `es_ES-sharvard`, CC BY 3.0: [Sharvard corpus](https://doi.org/10.7488/ds/75), V. Aubanel, M. L. García Lecumberri y M. Cooke; convertida con ElevenLabs). Motor: [Godot](https://godotengine.org/). Servidor de cuentas: Supabase.
 
 ## Aviso
 
