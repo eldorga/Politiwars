@@ -4,7 +4,7 @@
 
 # Politiwars
 
-> Versión actual del juego: **v1.59.0-beta**.
+> Versión actual del juego: **v1.60.0-beta**.
 
 **Arcade de acción 2D en pixel art con oleadas, 88 armas, jefes, casino y humor político.**
 Gratis, en el navegador. **Está hecho para jugarse en PC** (teclado y ratón): el modo móvil existe solo para poder investigar y probar el juego en ese medio, va mal y no se pensó para ello.
