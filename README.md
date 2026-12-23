@@ -4,10 +4,10 @@
 
 # Politiwars
 
-> Versión actual del juego: **v1.68.0-beta**.
+> Versión actual del juego: **v1.69.0-beta**.
 
-**Arcade de acción 2D en pixel art con oleadas, 88 armas, jefes, casino y humor político.**
-Gratis, en el navegador. **Está hecho para jugarse en PC** (teclado y ratón): el modo móvil existe solo para poder investigar y probar el juego en ese medio, va mal y no se pensó para ello.
+**Arcade de acción 2D en pixel art: oleadas, 88 armas, decretos, jefes, casino y humor político.**
+Gratis, en el navegador de tu ordenador, con teclado y ratón.
 
 ### [▶ Jugar ahora en el navegador](https://eldorga.github.io/Politiwars/)
 
@@ -20,22 +20,37 @@ Gratis, en el navegador. **Está hecho para jugarse en PC** (teclado y ratón): 
 
 </div>
 
-> *Politiwars is a free 2D pixel-art arcade shooter with enemy waves, bosses, 88 weapons, a shop and a casino. Play it in your browser on PC or phone: **https://eldorga.github.io/Politiwars/** · Downloads for Windows, Linux and macOS in [Releases](https://github.com/eldorga/Politiwars/releases).*
+> *Politiwars is a free 2D pixel-art arcade shooter with enemy waves, bosses, 88 weapons, a shop and a casino. Play it in your desktop browser: **https://eldorga.github.io/Politiwars/** · Downloads for Windows, Linux and macOS in [Releases](https://github.com/eldorga/Politiwars/releases).*
 
 ## Qué es
 
-Un shooter arcade de oleadas con estética de recreativa de los 90 y tono de parodia política. Aguantas oleadas de enemigos, derrotas jefes, completas contratos, subes de nivel y compras armas, granadas y mejoras propias de cada arma. Eliges una campaña de 10 oleadas o el modo INFINITO, desbloqueas líderes jugables con súper propio, te juegas los dólares en un casino de tragaperras con bote progresivo y los gastas en la **ARMERÍA**. Cuantas más mejoras llevas y más deprisa matas, más duros se vuelven los enemigos. Es una **parodia satírica**: los personajes y situaciones son ficticios.
+Un shooter arcade de oleadas con estética de recreativa de los 90 y tono de parodia política. Aguantas la oleada, cierras el contrato y pasas por el **Consejo de Ministros**, donde apruebas uno de tres decretos que cambian el resto de la partida. Al final de la campaña te espera **LA URNA**. Es una **parodia satírica**: los personajes y situaciones son ficticios.
 
-|  |  |
+- **Cinco escenarios** pintados a mano en pixel art: la Puerta del Sol al atardecer, el Kremlin bajo la aurora, la Casa Blanca en primavera, el desierto del petróleo y un puerto offshore de noche.
+- **88 armas**, cada una con mejoras propias, granadas de mano y siete poderes que caen al suelo.
+- **Decretos:** 25 en cinco ministerios. Si juntas los de un mismo ministerio, consigues mayoría absoluta.
+- **Esquiva** que te hace invulnerable un instante; si rozas la bala, es perfecta.
+- **Escuadras y élites:** élites blindados, rabiosos, explosivos o sobornados, y jefes con varias fases.
+- **CAMPAÑA** de 10 oleadas, **INFINITO**, cooperativo y duelos en línea.
+- **Líderes jugables** que se desbloquean, cada uno con su súper, titulares de última hora, tragaperras y **ARMERÍA**.
+
+| Consejo de Ministros | Jefe final: LA URNA |
 |---|---|
-| ![Menú](media/menu.png) | ![Partida en PC](media/juego-pc.png) |
-| ![Elegir PC o móvil](media/selector-plataforma.png) | |
+| ![Consejo de Ministros: tres decretos a elegir](media/consejo.png) | ![Combate contra LA URNA](media/urna.png) |
+| **La Puerta del Sol** | **El Kremlin** |
+| ![Partida en la Puerta del Sol](media/sol.png) | ![Partida en el Kremlin](media/kremlin.png) |
+| **La Casa Blanca** | **El desierto del petróleo** |
+| ![Partida en la Casa Blanca](media/casa-blanca.png) | ![Partida en el desierto](media/desierto.png) |
+| **El puerto offshore** | **La tienda** |
+| ![Partida en el puerto](media/puerto.png) | ![Tienda de armas](media/tienda.png) |
+| **Menú** | **Pausa, con el informe de la partida** |
+| ![Menú principal](media/menu.png) | ![Pausa con el informe de la partida](media/pausa.png) |
 
 ## Jugar
 
 | Dónde | Cómo |
 |---|---|
-| **Navegador (PC y móvil)** | <https://eldorga.github.io/Politiwars/>: sin instalar nada. Tras JUGAR eliges **PC** (teclado y ratón) o **MÓVIL** (dos joysticks y botones; **modo experimental que va mal: el juego no se hizo para móvil, juega en PC**). En iPhone, «Añadir a pantalla de inicio» para verlo a pantalla completa. |
+| **Navegador** | <https://eldorga.github.io/Politiwars/>: sin instalar nada. Solo ordenador: en un teléfono la página avisa y no carga el juego. |
 | **Windows, Linux, macOS** | [Releases](https://github.com/eldorga/Politiwars/releases/latest): descarga, descomprime y ejecuta. Sumas SHA-256 incluidas. |
 | **Descargas y versiones** | <https://eldorga.github.io/Politiwars/descargas/>: todas las releases con sus cambios. |
 
@@ -43,16 +58,18 @@ Los guardados del navegador son por dominio; con una **cuenta opcional** (usuari
 
 ## Controles
 
-| Acción | PC | Móvil |
-|---|---|---|
-| Mover | `A` `D` / flechas | Joystick izquierdo |
-| Saltar | `W` `↑` `Espacio` | Joystick arriba o botón SALTO |
-| Apuntar y disparar | Ratón / clic izquierdo | Joystick derecho (mantener = disparar; autoapuntado opcional) |
-| Correr | `Shift` | Automático tras 2 s moviéndote |
-| Golpe rápido / fuerte | `V` o clic derecho / `C` | Botones GOLPE / FUERTE |
-| Recargar · Súper del líder | `R` · `Q` | Botones RECARGA · SÚPER |
-| Contrato, mina o granada | `E` | Botón DEFENSA |
-| Pausa | `Esc` | Botón de pausa |
+| Acción | Tecla |
+|---|---|
+| Mover | `A` `D` o flechas |
+| Saltar | `W` `↑` `Espacio` |
+| Apuntar y disparar | Ratón y clic izquierdo |
+| Esquivar · Correr | `Mayús` al pulsar · al mantener |
+| Golpe rápido · fuerte | `V` o clic derecho · `C` |
+| Recargar · Súper del líder | `R` · `Q` |
+| Contrato, mina o granada | `E` |
+| Pausa | `Esc` |
+
+Las teclas se pueden cambiar en Opciones, salvo el disparo y `Esc`.
 
 ## Créditos
 
